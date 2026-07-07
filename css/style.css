@@ -33,25 +33,40 @@ body {
     border: 1px solid #fd6e0aFF;
 }
 
-.btn{
+.btn {
     background-color: white;
     color: #fd6e0aFF;
 }
 
-.btn:hover{
+.btn:hover {
     background-color: #fd6e0aFF;
     color: white;
 }
 
+.common-p {
+    color: #474747FF;
+    font-size: 14px;
+}
+
+.common-h2 {
+    font-size: 20px;
+    margin-top: -10px;
+}
+
 header {
-    background-color: #fff8f3FF;
+    background-color: #fff8f3d7;
     height: 92vh;
+
+}
+
+.header-bg {
+    height: 100%;
     background: url(../images/developer.png), url(../images/header_bg.png);
     background-repeat: no-repeat;
     background-position: bottom left, bottom right;
 }
 
-header div{
+header div {
     height: 90%;
 }
 
@@ -87,14 +102,40 @@ nav ul li a:hover {
 
 /* here-section-style */
 
-.hero-section{
+.hero-section {
     display: flex;
     align-items: center;
     position: absolute;
 }
 
-.hero-right{
+.hero-left h1 {
+    font-size: 45px;
+    color: #181818;
+}
+
+.hero-left p {
+    color: #474747FF;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.hero-right {
     position: relative;
     top: 86px;
-    right: -130px;
+    right: -570px;
+}
+
+/* about-me style */
+.about-me {
+    background-color: #fff8f3;
+    margin-top: 100px;
+    text-align: center;
+    padding: 30px 60px;
+    border-radius: 10px;
+}
+
+.about-me-info {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
 }
